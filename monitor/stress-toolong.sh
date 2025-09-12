@@ -4,4 +4,4 @@
 #SBATCH -p batch
 #SBATCH --reservation=school-batch
 
-stress --cpu 128 --timeout 10000s
+stress-ng --cpu 128 --timeout 10000s
